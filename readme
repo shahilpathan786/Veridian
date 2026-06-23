@@ -1,0 +1,69 @@
+# AI Startup Validator
+
+An AI-powered business intelligence platform that helps entrepreneurs validate startup ideas before investing time and money.
+
+Users can submit a business idea, and the system automatically researches the market, analyzes competitors, identifies opportunities, evaluates risks, and generates a detailed business report using LLMs, web search, and AI agents.
+
+---
+
+## Problem Statement
+
+Many founders start building products without understanding:
+
+- Market demand
+- Existing competitors
+- Revenue opportunities
+- Potential risks
+- Customer needs
+
+Researching all of this manually can take days or even weeks.
+
+AI Startup Validator automates the process and delivers actionable insights within minutes.
+
+---
+
+## Features
+
+### Idea Analysis
+Analyze a startup idea and identify:
+
+- Industry
+- Target audience
+- Core value proposition
+- Business category
+- Problem-solution fit
+
+### Market Research
+Generate insights about:
+
+- Market trends
+- Industry growth
+- Demand level
+- Market opportunities
+- Emerging technologies
+
+### Competitor Discovery
+Automatically discover competitors and analyze:
+
+- Products
+- Features
+- Pricing
+- Positioning
+- Strengths and weaknesses
+
+### Feature Gap Analysis
+Identify opportunities competitors are missing.
+
+Example:
+
+```text
+Competitor A:
+- AI Chatbot
+- Analytics Dashboard
+
+Competitor B:
+- AI Chatbot
+- Team Collaboration
+
+Opportunity:
+- AI Chatbot + Collaboration + Advanced Analytics

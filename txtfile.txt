@@ -1,0 +1,137 @@
+from app.tools.scrape_tool import scrape_url
+from app.agents.market_agent import MarketAgent
+from app.agents.competitor_agent import CompetitorAgent
+from app.llm import llm  # your LLM instance
+from app.agents.SWOT_agent import SWOTAgent
+from app.agents.strategy_agent import StrategyAgent
+from app.agents.report_agent import ReportAgent
+agent = CompetitorAgent(
+    llm=llm,
+    web_search=scrape_url
+)
+
+pagent = MarketAgent(
+    llm=llm,
+    web_search=scrape_url
+)
+
+# market_result = pagent.run(
+#     "AI-powered business analysis platform"
+# )
+
+# competitor_result = agent.run(
+#     "AI-powered business analysis platform"
+# )
+
+swot_agent = SWOTAgent(llm)
+
+# swot_result = swot_agent.run(
+#     business_idea="AI-powered business analysis platform",
+#     competitor_analysis=competitor_result,
+#     market_research=market_result
+# )
+
+strategy_agent = StrategyAgent(llm)
+
+# strategy_result = strategy_agent.run(
+#     business_idea="AI-powered business analysis platform",
+#     competitor_analysis=competitor_result,
+#     market_research=market_result,
+#     swot_analysis=swot_result
+# )
+
+report_agent = ReportAgent(llm)
+
+# report_result = report_agent.run(
+#     business_idea="AI-powered business analysis platform",
+#     competitor_analysis=competitor_result,
+#     market_research=market_result,
+#     swot_analysis=swot_result,
+#     strategy_analysis=strategy_result
+# )
+
+from app.workflow.analyze import analyze_business
+
+result = analyze_business(
+    business_idea="AI-powered business analysis platform",
+    competitor_agent=agent,
+    market_agent=pagent,
+    swot_agent=swot_agent,
+    strategy_agent=strategy_agent ,
+    report_agent=report_agent
+)
+
+# print(result)
+print("=== Competitor Analysis ===")
+print(result["competitors"])
+
+print("\n=== Market Research ===")
+print(result["market_research"])
+
+print("\n=== SWOT Analysis ===")
+print(result["swot"])
+
+print("\n=== Strategy ===")
+print(result["strategy"])
+
+print("\n=== Report ===")
+print(result["report"])
+
+
+
+
+
+# # result = scrape_url.invoke(
+# #     {"url": "https://en.wikipedia.org/wiki/News"}
+# # )
+
+# # print(result)
+
+# agent = CompetitorAgent(
+#     llm=llm,
+#     web_search=scrape_url
+# )
+
+# pagent = MarketAgent(
+#     llm=llm,
+#     web_search=scrape_url    
+# )
+
+# market_result = pagent.run(
+#     "AI-powered business analysis platform"
+# )
+
+# competitor_result = agent.run(
+#     "AI-powered business analysis platform"
+# )
+
+# swot_agent = SWOTAgent(llm)
+
+# # result = swot_agent.run(
+# #     business_idea="AI-powered business analysis platform",
+# #     competitor_analysis=competitor_result,
+# #     market_research=market_result
+# # )
+# strategy_agent = StrategyAgent(llm)
+
+# result = ReportAgent.run(
+#     business_idea="AI-powered business analysis platform",
+#     competitor_analysis=agent,
+#     market_research=pagent,
+#     swot_analysis=swot_agent,
+#     strategy_analysis=strategy_agent
+
+
+# )
+
+# # result = strategy_agent.run(
+# #     business_idea="AI-powered business analysis platform",
+# #     competitor_analysis=agent,
+# #     market_research=pagent,
+# #     swot_analysis=swot_agent
+# # )
+
+# # print(result.model_dump())
+
+
+# print(result.model_dump())

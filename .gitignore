@@ -1,0 +1,19 @@
+# Virtual Environment
+.venv
+
+# Environment Variables
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store

@@ -1,7 +1,6 @@
 from langchain_community.tools import tool
 import requests
 from bs4 import BeautifulSoup
-from tavily import TavilyClient
 from dotenv import load_dotenv
 import os
 load_dotenv()
